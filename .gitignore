@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit: configuración local y secretos
+.streamlit/secrets.toml
+
+# Archivos temporales y registros
+*.log
+*.tmp
+*.bak
+*.laccdb
+
+# Respaldos
+requirements_antes_correccion.txt
+*ANTES_PP_MENSUAL*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos locales de entorno
+.env
+.env.*
