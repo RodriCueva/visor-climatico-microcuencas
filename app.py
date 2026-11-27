@@ -578,7 +578,7 @@ else:
     st.divider()
     st.markdown("#### Variables climáticas · PISCO")
     st.caption(
-        f"Periodo: {registro['PERIODO']}. "
+        f"Precipitación: {registro['PERIODO_PP']}. Temperatura y PET: 1981-2016. "
         "Los valores corresponden a la microcuenca seleccionada."
     )
 
@@ -590,7 +590,7 @@ else:
         help=(
             "Cantidad media de precipitación acumulada "
             "durante un año en la microcuenca, "
-            "considerando el periodo 1981-2016."
+            "considerando el periodo 1981-2025."
         )
     )
 
@@ -601,7 +601,7 @@ else:
             "Precipitación del mes climatológicamente "
             "más lluvioso de la microcuenca. Se obtiene "
             "como el máximo de los 12 promedios mensuales "
-            "del periodo 1981-2016. No representa "
+            "del periodo 1981-2025. No representa "
             "un evento extremo histórico."
         )
     )
@@ -613,7 +613,7 @@ else:
             "Precipitación del mes climatológicamente "
             "más seco de la microcuenca. Se obtiene "
             "como el mínimo de los 12 promedios mensuales "
-            "del periodo 1981-2016. No representa "
+            "del periodo 1981-2025. No representa "
             "un evento extremo histórico."
         )
     )
@@ -654,10 +654,11 @@ else:
 
 
 
+    st.caption("Fuente de precipitación: [Gutierrez et al. (2026), PISCOp v3.0](https://doi.org/10.3390/hydrology13110306).")
     st.markdown("#### Ciclo anual de precipitación")
     st.caption(
         "Precipitación media mensual de la microcuenca "
-        "según PISCO (1981-2016). "
+        "según PISCOp v3.0 (1981-2025). "
         "Los valores representan promedios climatológicos."
     )
 
